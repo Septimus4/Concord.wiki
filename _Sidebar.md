@@ -1,2 +1,1 @@
-test
-test
+[Join our Telegram](https://t.me/+q21CvaDbwSw5Njlk)
